@@ -118,27 +118,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://sierra.ai)
 - [Documentation](https://docs.sierra.ai)
-- [Pricing](https://sierra.ai/contact)
-- [Support](https://sierra.ai/contact)
 - [Blog](https://sierra.ai/blog)
-- [Terms of service](https://sierra.ai/legal/terms-of-service)
-- [Privacy policy](https://sierra.ai/legal/privacy-policy)
+- [Security](https://sierra.ai/responsible-disclosure)
+- [Terms of service](https://sierra.ai/terms-and-conditions)
+- [Privacy policy](https://sierra.ai/privacy-policy)
 - [GitHub](https://github.com/sierra-ai)
+- [Status](https://status.sierra.ai/)
 
 ## API Evangelist rating
 
-**Kin Score 17.8** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 17.9** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 18.4 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 27.6 |
+| Access clarity | 27.7 |
 
-**Agent readiness 9.3** — agent-aware
+**Agent readiness 9.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -163,6 +163,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 15.5** — AI & Biometrics
 
